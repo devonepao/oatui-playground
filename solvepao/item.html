@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolvePao: A new way to collaborate on open challenges | SolvePao</title>
+    <!-- Oat UI CSS -->
+    <link rel="stylesheet" href="css/oat.css">
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .comment-tree {
+            margin-top: 20px;
+        }
+
+        .comment {
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .comment-meta {
+            color: var(--meta-color);
+            font-size: 11px;
+            margin-bottom: 5px;
+        }
+
+        .comment-body {
+            color: var(--text-color);
+            line-height: 1.5;
+        }
+
+        .comment-reply {
+            font-size: 11px;
+            margin-top: 5px;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .comment-children {
+            margin-left: 30px;
+            /* Indentation for threaded comments */
+            border-left: 1px solid #eee;
+            /* Visual guide */
+            padding-left: 10px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">P</a>
+            <nav>
+                <a href="index.html" style="font-weight: bold;">SolvePao</a>
+                <a href="submit.html">submit</a>
+            </nav>
+            <a href="login.html" class="login-btn">login</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="main-container" style="display: block;"> <!-- Overriding grid for single column view -->
+
+        <!-- Post Details -->
+        <article class="post-item" style="margin-bottom: 20px;">
+            <div class="vote-arrow" style="font-size: 16px;">▲</div>
+            <div class="post-content">
+                <h1 class="post-title" style="font-size: 18px;"><a href="#">SolvePao: A new way to collaborate on open
+                        challenges</a> <span class="post-meta">(solvepao.com)</span></h1>
+                <div class="post-meta" style="font-size: 12px;">
+                    89 points by <a href="#">founder_jim</a> 5 hours ago | <a href="#">hide</a> | <a href="#">21
+                        comments</a>
+                </div>
+                <div style="margin-top: 15px; line-height: 1.6;">
+                    <p>We are building a platform to help researchers and innovators verify and collaborate on
+                        solutions. Often great ideas get lost in noise. SolvePao is an attempt to fix that using a
+                        community-driven approach similar to scientific peer review but faster.</p>
+                    <p>Would love your feedback!</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Add Comment -->
+        <div style="margin-bottom: 30px;">
+            <textarea rows="5"
+                style="width: 100%; max-width: 600px; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit;"></textarea>
+            <br>
+            <button class="btn-primary"
+                style="width: auto; padding-left: 20px; padding-right: 20px; margin-top: 10px;">Add Comment</button>
+        </div>
+
+        <!-- Comments -->
+        <div class="comment-tree">
+
+            <!-- Comment 1 -->
+            <div class="comment">
+                <div class="comment-meta">
+                    <a href="#">user123</a> 4 hours ago [-]
+                </div>
+                <div class="comment-body">
+                    This looks interesting. How do you plan to handle verified experts?
+                </div>
+                <div class="comment-reply">reply</div>
+
+                <!-- Nested Comment -->
+                <div class="comment-children">
+                    <div class="comment">
+                        <div class="comment-meta">
+                            <a href="#">founder_jim</a> 3 hours ago [-]
+                        </div>
+                        <div class="comment-body">
+                            Great question! We are implementing a reputation system based on past successful submissions
+                            and peer validation.
+                        </div>
+                        <div class="comment-reply">reply</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comment 2 -->
+            <div class="comment">
+                <div class="comment-meta">
+                    <a href="#">innovator_x</a> 2 hours ago [-]
+                </div>
+                <div class="comment-body">
+                    Is the code open source?
+                </div>
+                <div class="comment-reply">reply</div>
+
+                <!-- Nested Comment -->
+                <div class="comment-children">
+                    <div class="comment">
+                        <div class="comment-meta">
+                            <a href="#">founder_jim</a> 1 hour ago [-]
+                        </div>
+                        <div class="comment-body">
+                            Not yet, but we plan to open source the core logic soon.
+                        </div>
+                        <div class="comment-reply">reply</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Oat UI JS -->
+    <script src="js/oat.js"></script>
+</body>
+
+</html>
